@@ -970,12 +970,7 @@
           "price": "$130"
         },
         {
-          "label": "5 Sessions",
-          "price": "$575",
-          "note": "$115 per session"
-        },
-        {
-          "label": "12 Sessions",
+          "label": "10 Sessions",
           "price": "$1100",
           "note": "$110 per session"
         }
